@@ -1,1 +1,1 @@
-# devsecops-journey
+# DevSecOps Journey
