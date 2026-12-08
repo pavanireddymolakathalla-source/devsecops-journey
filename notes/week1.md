@@ -1,1 +1,1 @@
- git restore : removes uncommitted edits and returns to last commit\ngit restore --staged :it is undo for git add\ngit rest : for local unpushed commits\ngit revert : anything which  is already shared\n.env holds api keys and passwords\n
+ conflict : when main is ahead of your commits then conflict occurs , Resolve : open file edit add commit , abort : cancel the merge
