@@ -1,1 +1,1 @@
-Goal: DevSecOps engineer in Sweden
+Goal: DevSecOps engineer in Malmö
