@@ -1,1 +1,1 @@
-ADD: includes changes, COMMIT:saved snapshot, PUSH:uploads commits to repository, BRANCH:it is a separate line of work, PULL REQUEST: a proposal to merge a branch
+ git restore : removes uncommitted edits and returns to last commit\ngit restore --staged :it is undo for git add\ngit rest : for local unpushed commits\ngit revert : anything which  is already shared\n.env holds api keys and passwords\n
